@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310772533757",
+    "project_id": "bug-it-e6fd2",
+    "storage_bucket": "bug-it-e6fd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310772533757:android:f033dd7f8ddcfba4b5f194",
+        "android_client_info": {
+          "package_name": "com.example.bugit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGiDFcYYQLlwN54Qo7OdZbPFLBdwWD3AM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

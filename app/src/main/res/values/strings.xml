@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Bug It</string>
+    <string name="icon_add_description">icon add description</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="attachments">Attachments</string>
+    <string name="create">Create</string>
+    <string name="bugs_list">Bugs List</string>
+    <string name="bug_details">Bug Details</string>
+    <string name="bug_creation">Bug Creation</string>
+    <string name="uploading_image">Uploading Image....</string>
+    <string name="card_created_successfully">Card created successfully</string>
+    <string name="camera_permission_is_required">Camera permission is required</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="choose_an_image_from_the_gallery_or_take_a_new_photo.">Choose an image from the gallery or take a new photo.</string>
+    <string name="gallery">Gallery</string>
+    <string name="camera">Camera</string>
+</resources>
